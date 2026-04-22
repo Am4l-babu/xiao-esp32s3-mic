@@ -1,0 +1,30 @@
+# PlatformIO build outputs
+.pio/
+.pioenvs/
+.piosam/
+.vscode/
+.vscode-dext/
+.vs/
+
+# Python virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+*.code-workspace
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Build artifacts
+*.o
+*.a
+*.elf
+*.bin
